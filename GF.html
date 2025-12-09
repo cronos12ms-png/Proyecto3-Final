@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Juego 1vsbot</title>
+    <link rel="stylesheet" href="juego.css">
+</head>
+<body>
+
+<script>
+
+var opcion;
+var compu;
+
+function jugar(){
+
+    opcion = prompt("Escriba lo que elija como se muestra Elige: piedra, papel o tijeras");
+
+    var aleatorio = Math.floor(Math.random()*3);
+
+    if(aleatorio == 0){
+        compu = "piedra";
+    }
+    if(aleatorio == 1){
+        compu = "papel";
+    }
+    if(aleatorio == 2){
+        compu = "tijeras";
+    }
+
+    document.write("<h2>PROFE</h2>")
+    document.write("<h2>Tu elegiste: "+ opcion +"</h2>");
+    document.write("<h2>La compu eligió: "+ compu +"</h2>");
+
+    if(opcion == compu){
+        document.write("<h3>Empate!</h3>");
+        document.write("<h1>Ja!, elijieron lo mismo")
+    }
+    else if(opcion=="piedra" && compu=="tijeras"){
+        document.write("<h1>FELICIDADES GANASTE")
+        document.write("<br>"+ opcion+ " le gana a " + compu)
+        } 
+    else if (opcion=="papel" && compu=="piedra"){
+        document.write("<h1>FELICIDADES GANASTE")
+        document.write("<br>"+ opcion+ " le gana a " + compu)
+        }
+    else if(opcion=="tijeras" && compu=="papel"){
+        document.write("<h1>FELICIDADES GANASTE")
+        document.write("<br>"+ opcion+ " le gana a " + compu)
+        }
+    else if(opcion=="piedra" && compu=="papel"){
+        document.write("<h1>PERDEDOR")
+        document.write("<br>"+ compu+ " le gana a " + opcion)
+        } 
+    else if (opcion=="papel" && compu=="tijeras"){
+        document.write("<h1>PERDEDOR")
+        document.write("<br>"+ compu+ " le gana a " + opcion)
+        }
+    else if(opcion=="tijeras" && compu=="piedra"){
+        document.write("<h1>PERDEDOR")
+        document.write("<br>"+ compu+ " le gana a " + opcion)
+        }
+    else{
+        document.write("ERROR Ninguna de las opciones ingresada son validas, Favor de reiniciar")
+    }
+    }
+    
+
+
+
+jugar();
+
+</script>
+<footer><h1>REINICIAR</h1></footer>
+<footer><a href="GF.html"><img src="flecharegr.png" class="regreso"></a></footer>
+
+</body>
+</html> 

@@ -1,0 +1,42 @@
+#contenedor {
+    margin: 0 auto;
+    width: 900px;
+}
+body{
+    background-image: url(fondo\ tremendo.jpg);
+    color:white;
+    font-family: Arial;
+}
+header{
+    background-color: rgba(0, 0, 0, 0.507);
+    color: crimson;
+    float: left;
+    height: 200px;
+    padding: 20px;
+    text-align: center;
+    width: 900px;
+}
+.redes{
+    width: 270px;
+    height: 270px;
+    margin: 75px;
+    transition: 1s;
+    border-radius: 40%;
+    float: left;
+}
+.redes:hover{
+    filter:grayscale(80%);
+    transform: scale(1.1);
+    transition: 1s;
+}
+.regreso{
+    background-color: aqua;
+    width: 100px;
+    height: 100px;
+    transition: 1s;
+}
+.regreso:hover{
+    filter: sepia(50%);
+    transform: scale(1.1);
+    transition: 1s;
+}
